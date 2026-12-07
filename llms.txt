@@ -1,11 +1,11 @@
 # State roofing guides
 
 - [New York roofing guides](https://birneyj1218.github.io/rcnm-homeowner-guides/new-york-roof-replacement-guide/)
+  - [New York Roof Cost and Quote Comparison Guide](https://rcnm-homeowner-guides.s3.us-east-2.amazonaws.com/new-york-roof-replacement-guide/new-york-roof-replacement-cost-drivers-quote-comparison/index.html)
+  - [New York Roof Claims and Complaint Help](https://storage.googleapis.com/rcnm-homeowner-guides/new-york-roof-replacement-guide/new-york-homeowners-insurance-roof-claims-deductibles-complaint-help/index.html)
+  - [Buffalo Ice Dam Roof Inspection and Repair Guide](https://roof-guides-1de668.gitlab.io/new-york-roof-replacement-guide/buffalo-snow-ice-dams-winter-roof-damage/)
+  - [Queens Roofer License and Permits Guide](https://rcnm-homeowner-guides.pages.dev/new-york-roof-replacement-guide/nyc-home-improvement-contractor-licenses-permits-vs-new-york/)
+  - [Queens Storm Chaser and Door-to-Door Scam Guide](https://birneyj1218.github.io/rcnm-homeowner-guides/new-york-roof-replacement-guide/avoiding-storm-chaser-door-to-door-contractor-scams-queens/)
+  - [Buffalo Cool Roofs After the Federal Credit](https://rcnm-homeowner-guides.s3.us-east-2.amazonaws.com/new-york-roof-replacement-guide/buffalo-cool-roofs-winter-performance-federal-energy-efficiency-credit/index.html)
 - [Ohio roofing guides](https://birneyj1218.github.io/rcnm-homeowner-guides/ohio-roof-replacement-guide/)
-  - [Ohio Roof Replacement Costs: Drivers and Quote Comparison](https://rcnm-homeowner-guides.s3.us-east-2.amazonaws.com/ohio-roof-replacement-guide/ohio-roof-replacement-cost-quote-comparison/index.html)
-  - [Ohio Roof Insurance Claims: Deductibles and Complaint Help](https://storage.googleapis.com/rcnm-homeowner-guides/ohio-roof-replacement-guide/ohio-homeowners-insurance-roof-claims-deductibles-complaint-help/index.html)
-  - [Ohio Hail and Wind Roof Damage: A Columbus Homeowner Guide](https://roof-guides-1de668.gitlab.io/ohio-roof-replacement-guide/ohio-hail-wind-storm-roof-damage-guide/)
-  - [Columbus Roofer License and Permits Guide](https://rcnm-homeowner-guides.pages.dev/ohio-roof-replacement-guide/columbus-roofing-contractor-registration-permit-quote-checks/)
-  - [Ohio Door-to-Door Roofing Cancellation Rights](https://birneyj1218.github.io/rcnm-homeowner-guides/ohio-roof-replacement-guide/ohio-home-solicitation-cancellation-storm-chaser-scams/)
-  - [Cleveland Cool Roofs After the Federal Credit](https://rcnm-homeowner-guides.s3.us-east-2.amazonaws.com/ohio-roof-replacement-guide/cleveland-cool-roofs-winter-federal-energy-credit/index.html)
 - [Texas roofing guides](https://birneyj1218.github.io/rcnm-homeowner-guides/texas-roof-replacement-guide/)
