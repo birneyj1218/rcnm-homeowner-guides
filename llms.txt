@@ -1,5 +1,5 @@
 # State roofing guides
 
-- [roofcontractors-new-york-roof-guide-01 roofing guides](https://birneyj1218.github.io/rcnm-homeowner-guides/new-york-roof-replacement-guide/)
-- [roofcontractors-ohio-roof-guide-01 roofing guides](https://birneyj1218.github.io/rcnm-homeowner-guides/ohio-roof-replacement-guide/)
-- [roofcontractors-texas-roof-costs-01 roofing guides](https://birneyj1218.github.io/rcnm-homeowner-guides/texas-roof-replacement-guide/)
+- [New York roofing guides](https://birneyj1218.github.io/rcnm-homeowner-guides/new-york-roof-replacement-guide/)
+- [Ohio roofing guides](https://birneyj1218.github.io/rcnm-homeowner-guides/ohio-roof-replacement-guide/)
+- [Texas roofing guides](https://birneyj1218.github.io/rcnm-homeowner-guides/texas-roof-replacement-guide/)
