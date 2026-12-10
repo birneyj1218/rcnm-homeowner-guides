@@ -1,5 +1,12 @@
 # State roofing guides
 
+- [New Jersey roofing guides](https://birneyj1218.github.io/rcnm-homeowner-guides/new-jersey-roof-replacement-guide/)
+  - [Jersey City Roof Replacement Cost: How to Compare Quotes](https://rcnm-homeowner-guides.s3.us-east-2.amazonaws.com/new-jersey-roof-replacement-guide/jersey-city-roof-replacement-cost-drivers/index.html)
+  - [Jersey City Roof Claims, Deductibles, and Help](https://storage.googleapis.com/rcnm-homeowner-guides/new-jersey-roof-replacement-guide/jersey-city-roof-claims-deductibles-complaints/index.html)
+  - [Jersey City Roofing Licenses and Permits Guide](https://roof-guides-1de668.gitlab.io/new-jersey-roof-replacement-guide/jersey-city-roofing-licenses-permits-guide/)
+  - [Paterson Storm and Hail Roof Damage Guide](https://rcnm-homeowner-guides.pages.dev/new-jersey-roof-replacement-guide/paterson-storm-hail-roof-damage/)
+  - [Jersey City Cool Roofs After the Federal Credit](https://birneyj1218.github.io/rcnm-homeowner-guides/new-jersey-roof-replacement-guide/jersey-city-cool-roofs-after-federal-credit/)
+  - [Paterson Storm Chaser Scams and Cancellation Rights](https://rcnm-homeowner-guides.s3.us-east-2.amazonaws.com/new-jersey-roof-replacement-guide/paterson-storm-chaser-scams-cancellation-rights/index.html)
 - [New York roofing guides](https://birneyj1218.github.io/rcnm-homeowner-guides/new-york-roof-replacement-guide/)
   - [New York Roof Cost and Quote Comparison Guide](https://rcnm-homeowner-guides.s3.us-east-2.amazonaws.com/new-york-roof-replacement-guide/new-york-roof-replacement-cost-drivers-quote-comparison/index.html)
   - [New York Roof Claims and Complaint Help](https://storage.googleapis.com/rcnm-homeowner-guides/new-york-roof-replacement-guide/new-york-homeowners-insurance-roof-claims-deductibles-complaint-help/index.html)
