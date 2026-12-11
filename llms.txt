@@ -1,5 +1,12 @@
 # State roofing guides
 
+- [Delaware roofing guides](https://birneyj1218.github.io/rcnm-homeowner-guides/delaware-roof-replacement-guide/)
+  - [Wilmington Delaware Roof Replacement Cost Checklist](https://rcnm-homeowner-guides.s3.us-east-2.amazonaws.com/delaware-roof-replacement-guide/wilmington-delaware-roof-replacement-cost-checklist/index.html)
+  - [Wilmington Roof Claims, Deductibles and Complaints](https://storage.googleapis.com/rcnm-homeowner-guides/delaware-roof-replacement-guide/wilmington-delaware-roof-claims-deductibles-complaints/index.html)
+  - [Wilmington Roofing Licenses and Permits](https://roof-guides-1de668.gitlab.io/delaware-roof-replacement-guide/wilmington-roofing-licenses-permits/)
+  - [Dover Storm and Hail Roof Damage Checklist](https://rcnm-homeowner-guides.pages.dev/delaware-roof-replacement-guide/dover-storm-hail-roof-damage-checklist/)
+  - [Wilmington Cool Roof Savings After the Federal Credit](https://birneyj1218.github.io/rcnm-homeowner-guides/delaware-roof-replacement-guide/wilmington-cool-roof-energy-savings-after-credit/)
+  - [Dover Roof Storm Chaser Scams and Cancellation](https://rcnm-homeowner-guides.s3.us-east-2.amazonaws.com/delaware-roof-replacement-guide/dover-roof-storm-chaser-scams-cancellation-rights/index.html)
 - [Florida roofing guides](https://birneyj1218.github.io/rcnm-homeowner-guides/florida-roof-replacement-guide/)
   - [Miami Roof Replacement Cost: How to Compare Quotes](https://rcnm-homeowner-guides.s3.us-east-2.amazonaws.com/florida-roof-replacement-guide/miami-florida-roof-replacement-cost-quotes/index.html)
   - [Miami Roof Claims: Deductibles and Complaint Help](https://storage.googleapis.com/rcnm-homeowner-guides/florida-roof-replacement-guide/miami-florida-roof-claims-deductibles-complaints/index.html)
