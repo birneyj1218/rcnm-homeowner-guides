@@ -18,6 +18,7 @@ Allow: /
 
 Sitemap: https://birneyj1218.github.io/rcnm-homeowner-guides/delaware-roof-replacement-guide/sitemap.xml
 Sitemap: https://birneyj1218.github.io/rcnm-homeowner-guides/florida-roof-replacement-guide/sitemap.xml
+Sitemap: https://birneyj1218.github.io/rcnm-homeowner-guides/georgia-roof-replacement-guide/sitemap.xml
 Sitemap: https://birneyj1218.github.io/rcnm-homeowner-guides/illinois-roof-replacement-guide/sitemap.xml
 Sitemap: https://birneyj1218.github.io/rcnm-homeowner-guides/new-jersey-roof-replacement-guide/sitemap.xml
 Sitemap: https://birneyj1218.github.io/rcnm-homeowner-guides/new-york-roof-replacement-guide/sitemap.xml
