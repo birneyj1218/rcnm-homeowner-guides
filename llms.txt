@@ -27,7 +27,7 @@
   - [Chicago Roofing Licenses and Permits](https://roof-guides-1de668.gitlab.io/illinois-roof-replacement-guide/chicago-roofing-licenses-permits-guide/)
   - [Aurora Storm and Hail Roof Damage Guide](https://rcnm-homeowner-guides.pages.dev/illinois-roof-replacement-guide/aurora-storm-hail-roof-damage-guide/)
   - [Chicago Cool Roofs After the Federal Credit](https://birneyj1218.github.io/rcnm-homeowner-guides/illinois-roof-replacement-guide/chicago-cool-roofs-after-federal-credit/)
-  - [Aurora Storm Chaser Scams: Right-to-Cancel Law](https://rcnm-homeowner-guides.netlify.app/illinois-roof-replacement-guide/aurora-storm-chaser-scams-right-to-cancel-law/)
+  - [Aurora Storm Chaser Scams: Right-to-Cancel Law](https://evolvaiagents.codeberg.page/rcnm-homeowner-guides/illinois-roof-replacement-guide/aurora-storm-chaser-scams-right-to-cancel-law/)
 - [New Jersey roofing guides](https://birneyj1218.github.io/rcnm-homeowner-guides/new-jersey-roof-replacement-guide/)
   - [Jersey City Roof Replacement Cost: How to Compare Quotes](https://rcnm-homeowner-guides.s3.us-east-2.amazonaws.com/new-jersey-roof-replacement-guide/jersey-city-roof-replacement-cost-drivers/index.html)
   - [Jersey City Roof Claims, Deductibles, and Help](https://storage.googleapis.com/rcnm-homeowner-guides/new-jersey-roof-replacement-guide/jersey-city-roof-claims-deductibles-complaints/index.html)
