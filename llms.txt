@@ -13,7 +13,7 @@
   - [Miami Homeowner Roofing License and Permit Checklist](https://roof-guides-1de668.gitlab.io/florida-roof-replacement-guide/miami-homeowner-roofing-license-permit-checklist/)
   - [Orlando Hurricane and Wind Roof Damage Guide](https://rcnm-homeowner-guides.pages.dev/florida-roof-replacement-guide/orlando-hurricane-wind-roof-damage-guide/)
   - [Miami Cool Roof Savings and Quote Guide](https://birneyj1218.github.io/rcnm-homeowner-guides/florida-roof-replacement-guide/miami-cool-roofs-after-federal-energy-credit/)
-  - [Avoid Storm Chaser Roofing Scams in Orlando](https://rcnm-homeowner-guides.s3.us-east-2.amazonaws.com/florida-roof-replacement-guide/avoid-orlando-storm-chaser-roofing-scams/index.html)
+  - [Avoid Storm Chaser Roofing Scams in Orlando](https://evolvaiagents.codeberg.page/rcnm-homeowner-guides/florida-roof-replacement-guide/avoid-orlando-storm-chaser-roofing-scams/)
 - [Georgia roofing guides](https://birneyj1218.github.io/rcnm-homeowner-guides/georgia-roof-replacement-guide/)
   - [Atlanta Roof Replacement Cost and Quote Guide](https://rcnm-homeowner-guides.s3.us-east-2.amazonaws.com/georgia-roof-replacement-guide/atlanta-roof-replacement-cost-quote-guide/index.html)
   - [Atlanta Roof Claims and Deductibles: Homeowner Guide](https://storage.googleapis.com/rcnm-homeowner-guides/georgia-roof-replacement-guide/atlanta-roof-claims-deductibles-complaints/index.html)
